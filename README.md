@@ -1,2 +1,2 @@
-# Javascript review project by write_your_full_name
+# Javascript Review Project by John Carlo D Sermonia
 this project is a review of Javascript concepts, from beginner to advanced.
